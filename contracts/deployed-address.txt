@@ -1,0 +1,13 @@
+Network: Sepolia Testnet
+Contract Address: PASTE_YOUR_DEPLOYED_ADDRESS_HERE
+Deployer Address: PASTE_YOUR_WALLET_ADDRESS_HERE
+Block Number: PASTE_BLOCK_NUMBER_HERE
+Deployment Date: 2026-01-11
+
+RPC URL: https://eth-sepolia.g.alchemy.com/v2/a3S4ZuzJlFPna9DOLQ4oO
+Chain ID: 11155111
+
+Notes:
+- Copy ABI from Remix and paste into contracts/abi/CreatorKeys.json
+- Update frontend/.env with CONTRACT_ADDRESS
+- Update backend/.env with CONTRACT_ADDRESS
